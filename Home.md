@@ -1,3 +1,13 @@
 Welcome to the EXOFiddlerInspector wiki!
 
-Content to come.
+Functionality delivered in Inspector:
+
+* Exchange Request and response tabs under inspector tab.
+* Logic to write data from fields, plus alerts and comments based on known conditions.
+* Colourisation of sessions upon loading a .SAZ file.
+
+To do:
+
+* Colourisation of sessions upon live tracing.
+* Add tabs: request begin, response end, time elapsed.
+* Code review, standardisation.
