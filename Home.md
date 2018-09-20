@@ -1,4 +1,4 @@
-Welcome to the EXOFiddlerInspector wiki!
+EXOFiddlerExtention wiki!
 
 Functionality delivered in Inspector:
 
