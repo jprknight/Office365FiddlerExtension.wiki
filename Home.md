@@ -10,6 +10,6 @@ Features of this extension:
 * Colourisation of sessions upon loading a .SAZ file.
 * Colourisation of sessions upon live tracing.
 
-Topics:
+Wiki Topics:
 
 [Extension Colour Code Explanation](Extension-Colour-Code-Explanation)
