@@ -12,3 +12,7 @@ To do:
 
 * Building out traffic rule set.
 * Adding extension capabilities.
+
+Topics:
+
+[Extension Colour Code Explanation](https://github.com/jprknight/EXOFiddlerInspector/wiki/Extension-Colour-Code-Explanation)
