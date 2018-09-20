@@ -9,7 +9,3 @@ Features of this extension:
 * Adds an 'Exchange Online' menu to turn off extension features and other options.
 * Colourisation of sessions upon loading a .SAZ file.
 * Colourisation of sessions upon live tracing.
-
-Wiki Topics:
-
-[Extension Colour Code Explanation](Extension-Colour-Code-Explanation)
