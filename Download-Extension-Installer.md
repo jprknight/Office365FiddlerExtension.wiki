@@ -1,3 +1,3 @@
-The installer for this extension can be downloaded from:
+Download the extension from :
 
 [https://github.com/jprknight/EXOFiddlerExtension/releases](https://github.com/jprknight/EXOFiddlerExtension/releases)
