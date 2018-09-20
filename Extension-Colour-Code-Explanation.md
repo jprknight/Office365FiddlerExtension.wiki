@@ -1,4 +1,5 @@
 Grey -- Sessions not directly related to Outlook, OWA or Exchange.
+
 Green -- Everything checks out OK.
 Blue -- False positives. Typically these will be HTTP 5xx server responses which are expected with Exchange Online.
 Orange -- Warning on some event. May or may not be a critical issue. Typically HTTP 401 authentication challenges.
