@@ -8,4 +8,4 @@ Orange -- Warning on some event. May or may not be a critical issue. Typically H
 
 Red -- Critical issue to pay attention to. Typically HTTP 403 Forbidden or HTTP 5xx server errors.
 
-black with red text -- HTTP 20O OK server response with the keyword 'error' found in the response body, or other critical condition found. Generally looking to find broken conditions in the response body of what are 'OK' server responses.
+Black with red text -- HTTP 20O OK server response with the keyword 'error' found in the response body, or other critical condition found. Generally looking to find broken conditions in the response body of what are 'OK' server responses.
