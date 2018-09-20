@@ -1,13 +1,11 @@
 Welcome to the EXO Fiddler Extention wiki!
 
-Features of the extension:
+Features of the extension, altering the standard Fiddler UI:
 
-Alter standard Fiddler UI:
-
-* Adds a 'Response Time' column.
-* Adds a 'Response Server' column.
-* Adds an 'Exchange Type' column.
-* Adds an 'Exchange Online' response inspector tab.
-* Adds an 'Exchange Online' menu to turn off extension features and other options.
+* Add a 'Response Time' column.
+* Add a 'Response Server' column.
+* Add an 'Exchange Type' column.
+* Add an 'Exchange Online' response inspector tab.
+* Add an 'Exchange Online' menu to turn off extension features and other options.
 * Colourisation of sessions upon loading a .SAZ file.
 * Colourisation of sessions upon live tracing.
