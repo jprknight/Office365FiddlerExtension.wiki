@@ -11,3 +11,5 @@
 **Red**-- Critical issue to pay attention to. Typically HTTP 403 Forbidden or HTTP 5xx server errors.
 
 **Black with red text** -- HTTP 200 OK server response with the keyword 'error' and/or 'failed' found in the response body, or other critical condition found. Looking to find errors and failures lurking in HTTP 200 OK server responses.
+
+Found a session not colourised? Open an issue here: https://github.com/jprknight/EXOFiddlerExtension/issues
