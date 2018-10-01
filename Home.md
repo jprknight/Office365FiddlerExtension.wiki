@@ -2,7 +2,7 @@
 
 ## Colourise sessions.
 
-* Sessions are coloured according to their relevance to a known condition or failure.
+### Sessions are coloured according to their relevance to a known condition or failure.
   * Think traffic light colours with some additions.
   * See https://github.com/jprknight/EXOFiddlerExtension/wiki/Extension-Colour-Code-Explanation for more details.
 * Additional columns added to UI.
