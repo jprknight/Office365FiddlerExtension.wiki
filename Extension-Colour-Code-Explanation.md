@@ -10,4 +10,4 @@
 
 **Red**-- Critical issue to pay attention to. Typically HTTP 403 Forbidden or HTTP 5xx server errors.
 
-**Black with red text** -- HTTP 200 OK server response with the keyword 'error' found in the response body, or other critical condition found. Generally looking to find broken conditions in the response body of what are 'OK' server responses.
+**Black with red text** -- HTTP 200 OK server response with the keyword 'error' and/or 'failed' found in the response body, or other critical condition found. Looking to find errors and failures lurking in HTTP 200 OK server responses.
