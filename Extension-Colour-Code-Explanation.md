@@ -12,4 +12,6 @@
 
 **Black with red text** -- HTTP 200 OK server response with the keyword 'error' and/or 'failed' found in the response body, or other critical condition found. Looking to find errors and failures lurking in HTTP 200 OK server responses.
 
-Found a session not colourised? Open an issue here: https://github.com/jprknight/EXOFiddlerExtension/issues
+Found a session not colourised? Open an issue here: 
+
+https://github.com/jprknight/EXOFiddlerExtension/issues
