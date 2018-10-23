@@ -1,6 +1,6 @@
 **Grey** -- Sessions not directly related to Outlook, OWA or Exchange.
 
-**Green** -- Everything checks out OK.
+**Green** -- No known failure condition detected.
 
 **Blue** -- False positives. Typically these will be HTTP 5xx server responses which are expected with Exchange Online.
 
