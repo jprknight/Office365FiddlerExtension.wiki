@@ -36,6 +36,8 @@ This gives you the time it took to get the data from the Fiddler proxy to Outloo
 
 # 1st leg from Outlook to the Fiddler Proxy
 
-The first thing you need to know is in the round trip from Outlook to the Exchange server and back again, the Fiddler Proxy only knows when it first sees the request. It does not know when Outlook started sending the request and how long it took to arrive at the Fiddler Proxy. 
+It is important to note in the round trip from Outlook to the Exchange server and back again, the Fiddler Proxy only knows when it first sees the request. It does not know when Outlook started sending the request and how long it took to arrive at the Fiddler Proxy. 
+
+Calling special attention to: **ClientBeginRequest** The timestamp the request's first socket Send() operation was serviced by Fiddler.
 
 This can be an important point if any filter drivers are present on the client computer which could effect the traffic Outlook sends/receives. -- On this last point think Enterprise level security products, which manipulate network traffic before it even leaves an end users computer.
