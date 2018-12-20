@@ -2,7 +2,7 @@ You are investigating an Exchange Online related performance issue. What can you
 
 The first thing you need to know is in the round trip from Outlook and Exchange Online and back again, in a Fiddler trace we don't have any data showing how long it took for the data to leave Outlook and arrive to the Fiddler proxy as in the first leg of the journey. This can be an important point if any filter drivers are present on the client computer which could effect the traffic Outlook sends/receives. -- On this last point think Enterprise level security products, which manipulate network traffic before it even leaves an end users computer.
 
-With that said the first important piece of data we have is **elapsed time**, which is the time from when the request first arrives at the Fiddler proxy to the time it took to feed the data back to Outlook. The whole round trip between client and server.
+With that said the first important piece of data we have is **Elapsed Time**, which is the time from when the request first arrives at the Fiddler proxy to the time it took to feed the data back to Outlook. The whole round trip between client and server.
 
 Next up is **Server Think Time**, this is the important one. This number here is how long the responsible server took to process the request. If you think an Exchange Online server is giving slow responses for a given request this is where it is at.
 
