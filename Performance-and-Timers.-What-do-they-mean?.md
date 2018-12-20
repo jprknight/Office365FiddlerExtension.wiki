@@ -30,7 +30,7 @@ This gives you the time it took to get the data out of the Microsoft data center
 
 **ClientBeginResponse** The timestamp Fiddler began sending the response to the client.
 
-**ClientDoneRequest** The timestamp Fiddler completed reading the entire request from the client.
+**ClientDoneResponse** The timestamp Fiddler completed sending the response to the client.
 
 This gives you the time it took to get the data from the Fiddler proxy to Outlook running on the client computer the trace was captured from.
 
