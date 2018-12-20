@@ -34,7 +34,7 @@ This gives you the time it took to get the data out of the Microsoft data center
 
 This gives you the time it took to get the data from the Fiddler proxy to Outlook running on the client computer the trace was captured from.
 
-#1st leg from Outlook to the Fiddler Proxy
+# 1st leg from Outlook to the Fiddler Proxy
 
 The first thing you need to know is in the round trip from Outlook to the Exchange server and back again, the Fiddler Proxy only knows when it first sees the request. It does not know when Outlook started sending the request and how long it took to arrive at the Fiddler Proxy. 
 
