@@ -2,7 +2,7 @@ You are investigating an Exchange Online related performance issue, let's say fo
 
 Below is an explanation of the timers show on the Exchange Online inspector tab.
 
-# These two gives you the overall elapsed time.
+# Elapsed Time
 
 **ClientBeginRequest** The timestamp the request's first socket Send() operation was serviced by Fiddler.
 
@@ -10,7 +10,7 @@ Below is an explanation of the timers show on the Exchange Online inspector tab.
 
 The Elapsed Time value is displayed in a custom column in the Extension.
 
-# These two values give you the 'Server Think Time'.
+# Server Think Time
 
 **ServerGotRequest** The timestamp Fiddler completed sending the request to the server.
 
@@ -18,7 +18,7 @@ The Elapsed Time value is displayed in a custom column in the Extension.
 
 The 'Server Think Time' value is displayed in the Exchange Online inspector tab when checking individual sessions.
 
-# These give you the transmit time from the responding server back to Fiddler.
+# Transmit time from the responding server back to Fiddler
 
 **ServerBeginResponse** The timestamp Fiddler read the first packet of the server's response.
 
@@ -26,7 +26,7 @@ The 'Server Think Time' value is displayed in the Exchange Online inspector tab 
 
 This gives you the time it took to get the data out of the Microsoft data center, across the corporate network (LAN) and to the Fiddler proxy running on the client computer the trace was captured from.
 
-# These give us the transmit time from Fiddler back to Outlook.
+# Transmit time from Fiddler back to Outlook
 
 **ClientBeginResponse** The timestamp Fiddler began sending the response to the client.
 
@@ -34,7 +34,7 @@ This gives you the time it took to get the data out of the Microsoft data center
 
 This gives you the time it took to get the data from the Fiddler proxy to Outlook running on the client computer the trace was captured from.
 
-**1st leg from Outlook to the Fiddler Proxy**
+#1st leg from Outlook to the Fiddler Proxy
 
 The first thing you need to know is in the round trip from Outlook to the Exchange server and back again, the Fiddler Proxy only knows when it first sees the request. It does not know when Outlook started sending the request and how long it took to arrive at the Fiddler Proxy. 
 
