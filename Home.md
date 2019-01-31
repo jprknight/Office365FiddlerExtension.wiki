@@ -1,5 +1,7 @@
 # What does the extension do?
 
+The Exchange Online Fiddler Extension is an Outlook and Exchange Online centric troubleshooting tool. A publicly available tool which brings Microsoft support knowledge of Outlook and Exchange previously seen issues and solution guidance to customers whether they are in contact with Microsoft support or not.
+
 ## Colourise sessions.
 
 * Sessions are coloured according to their relevance to a known condition or failure.
