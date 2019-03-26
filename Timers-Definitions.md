@@ -40,4 +40,4 @@ It is important to note in the round trip from Outlook to the Exchange server an
 
 Calling special attention to: **ClientBeginRequest** The timestamp the request's first socket Send() operation was serviced by Fiddler.
 
-This can be an important point if any filter drivers are present on the client computer which could effect the traffic Outlook sends/receives. -- On this last point think Enterprise level security products, which manipulate network traffic before it even leaves an end users computer.
+This can be an important point if any filter drivers are present on the client computer which could affect the traffic Outlook sends/receives. -- On this last point think Enterprise level security products, which manipulate network traffic before it even leaves an end users computer.
