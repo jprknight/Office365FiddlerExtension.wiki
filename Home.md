@@ -18,7 +18,7 @@ The Exchange Online Fiddler Extension is an Outlook and Exchange Online centric 
 * Application Logging.
   * Logs the logic checks the extension finds on sessions into the Fiddler application log for viewing.
   * Check the log tab in the Fiddler application to see the log entries generated.
-Update Checking.
+* Update Checking.
   * If you load a SAZ file or click Check for Update on the extension menu the extension checks for an available update.
   * If you are live tracing (you open Fiddler to capture data, rather than double click a SAZ file) the extension does not attempt to check for update.
 * Menu added to the UI to control the extension.
