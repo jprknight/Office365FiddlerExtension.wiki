@@ -10,7 +10,7 @@ The Exchange Online Fiddler Extension is an Outlook and Exchange Online centric 
 * Additional columns added to UI.
   * Response time -- Shown when loading a SAZ file if enabled.
   * Response server -- The type of web server which responded to the request.
-  * Exchange Type -- This is a field populated from logic checks based on request and response values. This will contain the client used, type of connection, or process if not related to Exchange or Outlook.
+  * Session Type -- This is a field populated from logic checks based on request and response values. This will contain the client used, type of connection, or process if not related to Exchange or Outlook.
 * Inspector tab added to the UI.
   * The extension adds an Exchange Online tab to the response inspector list.
   * This tab brings together useful information for troubleshooting issues.
