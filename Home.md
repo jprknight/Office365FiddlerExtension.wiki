@@ -6,7 +6,7 @@ The Exchange Online Fiddler Extension is an Outlook and Exchange Online centric 
 
 * Sessions are coloured according to their relevance to a known condition or failure.
   * Think traffic light colours with some additions.
-  * See https://github.com/jprknight/EXOFiddlerExtension/wiki/Extension-Colour-Code-Explanation for more details.
+  * See <a href="https://github.com/jprknight/EXOFiddlerExtension/wiki/Extension-Colour-Code-Explanation">https://github.com/jprknight/EXOFiddlerExtension/wiki/Extension-Colour-Code-Explanation</a> for more details.
 * Additional columns added to UI.
   * Elapsed time -- Shown when loading a SAZ file if enabled.
   * Response server -- The type of web server which responded to the request.
