@@ -11,6 +11,8 @@ The Extension is an Office 365 centric troubleshooting tool. A publicly availabl
   * Elapsed time -- The time a request/response pair took to complete in an individual session.
   * Response server -- The type of web server which responded to the request.
   * Session Type -- This is a field populated from logic checks based on request and response values. This will contain the client used, type of connection, or process if not related to Exchange or Outlook.
+  * Host IP -- The IP address of the device or server which responded to the application request.
+  * Authentication -- Type of authentication involved in the session.
 * Inspector tab added to the UI.
   * The extension adds an Exchange Online tab to the response inspector list.
   * This tab brings together useful information for troubleshooting issues.
