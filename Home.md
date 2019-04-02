@@ -25,7 +25,6 @@ The Extension is an Office 365 centric troubleshooting tool. A publicly availabl
   * If you are live tracing (you open Fiddler to capture data, rather than double click a SAZ file) the extension does not attempt to check for update.
 * Menu added to the UI to control the extension.
   * Extension Enabled -- Running the extension with all options turned on involves a performance cost. You can turn off the extension if not currently using it. This will stop all session logic processing. The inspector tab will still show, however clearly displays the extension is disabled.
-  * Response Time Column Enabled (Load SAZ only), Response Server Column Enabled, and Exchange Type Column Enabled -- Each turn on or off these columns.
   * Application Logging Enabled -- Enable/disable switch for the application logging.
   * Extension Wiki -- Link out to the project Wiki.
   * Report Issues -- Link out to the project issues page.
