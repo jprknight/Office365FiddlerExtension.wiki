@@ -1,8 +1,8 @@
-# Download the extension
+## Download the extension
 
 [https://aka.ms/O365FiddlerExtension](https://aka.ms/O365FiddlerExtension)
 
-# What does the extension do?
+## What does the extension do?
 
 The Extension is an Office 365 centric troubleshooting tool. A publicly available tool which brings knowledge of previously seen issues and solution guidance to anyone troubleshooting Office 365 client application issues.
 
