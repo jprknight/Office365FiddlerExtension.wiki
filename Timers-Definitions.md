@@ -1,6 +1,4 @@
-You are investigating an Exchange Online related performance issue, let's say for simplicity sake with Outlook. What can you tell from the timers shown on the Exchange Online Inspector Tab?
-
-Below is an explanation of the timers show on the Exchange Online inspector tab.
+You are investigating an Office 365 related performance issue, let's say for simplicity sake with Outlook and Exchange Online. What can you tell from the timers shown on the Office 365 Inspector Tab?
 
 # Elapsed Time
 
