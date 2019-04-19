@@ -1,4 +1,4 @@
-# Download the extension from
+# Download the extension
 
 [https://aka.ms/O365FiddlerExtension](https://aka.ms/O365FiddlerExtension)
 
