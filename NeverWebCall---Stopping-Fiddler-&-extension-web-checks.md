@@ -4,7 +4,7 @@ What if you are working in an environment where you need to disable this? How do
 
 Ideally we hope you continue to let the extension check for any available updates to notify you about them and to call into the telemetry service. However, if for example you work in a government environment where you need to turn off these types of things this is how to do it.
 
-## Fiddler Application Preference
+## Extension Application Preference
 
 In order to stop the web calls that the Office 365 Fiddler Extension makes you will need to create a Fiddler application preference.
 
