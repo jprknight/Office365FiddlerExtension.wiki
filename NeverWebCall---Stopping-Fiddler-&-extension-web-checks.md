@@ -30,7 +30,9 @@ The extension is now going to tell you the NeverWebCall mode is running each tim
 
 ## Fiddler Application Updates
 
-While we are here you can also set this preference to stop Fiddler itself from doing update checks:
+While we are here you can also set this preference to stop Fiddler itself from doing update checks.
+
+Tools > Fiddler Options  > General Tab > Uncheck "Check for updates on startup"
 
 In the Quick Exec bar run:
 
