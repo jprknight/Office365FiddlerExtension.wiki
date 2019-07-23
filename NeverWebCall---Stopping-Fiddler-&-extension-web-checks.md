@@ -28,8 +28,6 @@ You will need to periodically check for updates yourself at https://aka.ms/O365F
 
 The extension is now going to tell you the NeverWebCall mode is running each time you start Fiddler with the extension enabled.
 
-# THE FOLLOWING IS UNDER INVESTIGATION AND IS CURRENTLY A HOLDING AREA FOR DATA.
-
 ## Fiddler Application Updates
 
 While we are here you can also set this preference to stop Fiddler itself from doing update checks:
@@ -43,8 +41,13 @@ Next create/edit the following registry string values:
 \HKEY_CURRENT_USER\Software\Microsoft\Fiddler2\
 
 CheckForUpdates set to _False_
-SendTelemetry set to _False_ - Not quite required to stop updates, but you probably don't want to send out any data.
+
+SendTelemetry set to _False_
+
+SendTelemetry is not required to stop updates, but you probably don't want to send out any data so it is included here.
 
 HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Fiddler2\
 
 BlockUpdateCheck set to _True_
+
+This last key seemed to actually block the update check as the first session as Fiddler attaches as the system proxy. In our lab environment we needed to create the Fiddler2 key within the Microsoft key as it was not present.
