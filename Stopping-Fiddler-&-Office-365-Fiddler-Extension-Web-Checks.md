@@ -12,7 +12,7 @@ In the Quick Exec bar run:
 
 <pre>prefs set "extensions.O365FiddlerExtension.NeverWebCall" true</pre>
 
-Note: You will need a version of the Office 365 Fiddler Extension greater than 1.0.70.
+Note: You will need a version of the Office 365 Fiddler Extension greater than 1.0.70 for this preference to be active.
 
 ## Considerations with disabling
 
