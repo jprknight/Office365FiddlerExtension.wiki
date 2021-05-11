@@ -2,7 +2,7 @@
 
 **Green** -- No known failure condition detected.
 
-**Blue** -- False positives. Typically these will be HTTP 5xx server responses which are expected with Exchange Online.
+**Blue** -- False positives. There are known instances where HTTP 502s are issued by Office 365 servers, but are expected even in working scenarios.
 
 **Orange** -- Warning on some event. May or may not be a critical issue. Typically HTTP 401 authentication challenges.
 
