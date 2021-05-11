@@ -1,4 +1,4 @@
-## Reliability of data
+## Reliability of data with utilFindInResponse
 
 While revisiting the code in the extension in May 2021 I found a function called "utilFindInResponse" was giving me inconsistent results when running a live trace. Loading the same data from a SAZ file was performing as expected.
 
