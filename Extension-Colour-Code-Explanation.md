@@ -1,4 +1,4 @@
-**Grey** -- Sessions not directly related to Outlook, OWA or Exchange.
+**Grey** -- Sessions not directly related to Office 365.
 
 **Green** -- No known failure condition detected.
 
