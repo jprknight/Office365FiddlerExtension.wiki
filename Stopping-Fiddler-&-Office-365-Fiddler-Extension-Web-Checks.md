@@ -10,9 +10,11 @@ In order to stop the web calls that the Office 365 Fiddler Extension makes you w
 
 In the Quick Exec bar run:
 
-<pre>prefs set "extensions.Office365FiddlerExtension.NeverWebCall" true</pre>
+<pre>prefs set "extensions.Office365FiddlerExtension.DisableWebCalls" true</pre>
 
 Note: You will need a version of the Office 365 Fiddler Extension greater than 1.0.70 for this preference to be active.
+
+Use about:config to check the preferences values.
 
 ## Considerations with disabling
 
