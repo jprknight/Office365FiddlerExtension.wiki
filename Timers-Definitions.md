@@ -1,5 +1,7 @@
 You are investigating an Office 365 related performance issue, let's say for simplicity sake with Outlook and Exchange Online. What can you tell from the timers shown on the Office 365 Inspector Tab?
 
+The first thing to know is a small number of sessions running in a number of seconds is not an indication of an issue. The session timers are included in the inspector to provide an overall sense of what is happening in any given session. A session running for 4 seconds is not bad, but needs to be taken into consideration with a wider review of the available data on the session. Usually server responses paint a better picture of what is happening in the Fiddler trace being reviewed.
+
 # Elapsed Time
 
 **ClientBeginRequest** The timestamp the request's first socket Send() operation was serviced by Fiddler.
