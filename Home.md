@@ -1,6 +1,8 @@
 ## Download the extension
 
-[https://aka.ms/O365FiddlerExtension](https://aka.ms/O365FiddlerExtension)
+Run the below in PowerShell on your computer:
+
+`Invoke-Expression (New-Object Net.WebClient).DownloadString('https://aka.ms/Deploy-Office365FiddlerExtension')`
 
 ## What does the extension do?
 
