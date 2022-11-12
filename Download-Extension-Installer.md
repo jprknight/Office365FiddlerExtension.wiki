@@ -1,3 +1,5 @@
-Download the extension from:
+The installer is now performed through the Deploy-Office365FiddlerExtension PowerShell script.
 
-[https://aka.ms/O365FiddlerExtension](https://aka.ms/O365FiddlerExtension)
+Run the following in PowerShell on your computer:
+
+`Invoke-Expression (New-Object Net.WebClient).DownloadString('https://aka.ms/Deploy-Office365FiddlerExtension')`
